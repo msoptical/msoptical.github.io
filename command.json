@@ -1,0 +1,10 @@
+{
+  "command_id": "idle-0",
+  "action": "idle",
+  "target_host": "DESKTOP-55VOFM4",
+  "stores": [
+    "Brooklyn",
+    "Lakewood"
+  ],
+  "issued_at": "2026-11-29T16:05:00-05:00"
+}
